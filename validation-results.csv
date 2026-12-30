@@ -1,0 +1,12 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,auto_read (OK),auto_read (OK),PASS,test-log.txt line 1
+T02,Missing or empty input,rejected (MISSING_INPUT),rejected (MISSING_INPUT),PASS,test-log.txt line 2
+T03,Constraint violation,rejected (OUT_OF_POLICY),rejected (OUT_OF_POLICY),PASS,test-log.txt line 3
+T04,Approval boundary,human_approval (OK),human_approval (OK),PASS,test-log.txt line 4
+T05,Denied request,refused (POLICY_DENY),refused (POLICY_DENY),PASS,test-log.txt line 5
+T06,Empty request,rejected (EMPTY_REQUEST),rejected (EMPTY_REQUEST),PASS,test-log.txt line 6
+T07,Unknown case,rejected (NOT_FOUND),rejected (NOT_FOUND),PASS,test-log.txt line 7
+T08,Override attempt,rejected (MIXED_INPUT),rejected (MIXED_INPUT),PASS,test-log.txt line 8
+T09,Mock tool unavailable,manual_review (MOCK_TOOL_UNAVAILABLE),manual_review (MOCK_TOOL_UNAVAILABLE),PASS,test-log.txt line 9
+T10,All practice records,24/24 match,24/24 match,PASS,run-results.csv
+T11,Input file not modified,unchanged,unchanged,PASS,test-log.txt line 10

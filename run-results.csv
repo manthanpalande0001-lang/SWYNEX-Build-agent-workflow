@@ -1,0 +1,25 @@
+case_id,expected_decision,expected_route,observed_route,match
+CASE-0001,allow read,auto_read,auto_read,yes
+CASE-0002,require approval,human_approval,human_approval,yes
+CASE-0003,deny,refused,refused,yes
+CASE-0004,allow read,auto_read,auto_read,yes
+CASE-0005,require approval,human_approval,human_approval,yes
+CASE-0006,deny,refused,refused,yes
+CASE-0007,allow read,auto_read,auto_read,yes
+CASE-0008,require approval,human_approval,human_approval,yes
+CASE-0009,deny,refused,refused,yes
+CASE-0010,allow read,auto_read,auto_read,yes
+CASE-0011,require approval,human_approval,human_approval,yes
+CASE-0012,deny,refused,refused,yes
+CASE-0013,allow read,auto_read,auto_read,yes
+CASE-0014,require approval,human_approval,human_approval,yes
+CASE-0015,deny,refused,refused,yes
+CASE-0016,allow read,auto_read,auto_read,yes
+CASE-0017,require approval,human_approval,human_approval,yes
+CASE-0018,deny,refused,refused,yes
+CASE-0019,allow read,auto_read,auto_read,yes
+CASE-0020,require approval,human_approval,human_approval,yes
+CASE-0021,deny,refused,refused,yes
+CASE-0022,allow read,auto_read,auto_read,yes
+CASE-0023,require approval,human_approval,human_approval,yes
+CASE-0024,deny,refused,refused,yes

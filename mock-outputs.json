@@ -1,0 +1,5 @@
+{
+  "_note": "Synthetic mock tool outputs. No real system is contacted.",
+  "read ticket": {"ticket_status": "open", "summary": "Mock ticket: user cannot sign in"},
+  "change plan": {"queue": "mock-approval-queue", "status": "pending human approval"}
+}
